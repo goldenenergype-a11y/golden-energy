@@ -1,0 +1,6 @@
+{
+  "name": "GOLDEN ENERGY — Sistema Integral de Eventos",
+  "description": "Sistema offline POS de barra, inventario en tiempo real, emisión de entradas QR con Pase VIP y escáner con cierre de caja para eventos.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
